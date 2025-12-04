@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+a{
+    color: #ffffff;
+    text-decoration:none ;
+}
+body{
+    background-image: linear-gradient(to right ,#520233,#dda0e3c3) ;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contaner{
+    width: 90%;
+    height: 640px;
+    background-image: linear-gradient(to right ,#2d0119e5,#4a03326d),url(imag/3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover ;
+}
+.contaner:hover{
+    background-image: linear-gradient(to right ,#2d0119e5 30%,transparent),
+    url(imag/3.jpg);
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.logo{
+    padding-left: 3px;
+    font-size: 30px;
+    text-transform: uppercase;
+}
+
+ul{
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul a{
+    border-bottom: 2px solid transparent;
+}
+ul a:hover{
+    border-bottom-color:  white;
+}
+.contat{
+    color: #ffffff ;
+    width: 50%;
+    margin-top: 60px;
+    padding: 40px;
+}
+.contat h2{
+    font-size: 70px;
+    text-transform: uppercase;
+}
+.contat p{
+    letter-spacing: 3px;
+    width: 400px;
+    padding: 20px 0;
+}
+.contaner button{
+    font-size: 20px;
+    padding: 10px 6px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+}
+.contaner button:hover{
+    background-color: transparent;
+    border-color:white ;
+    color: #ffffff;
+}
+
