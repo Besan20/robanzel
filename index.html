@@ -4,27 +4,120 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-
-    <title>Move</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,400;1,500;1,700&display=swap" rel="stylesheet">    <title>Move | Rapunzel</title>
 </head>
 <body>
-    <div class="contaner">
+
+    <div class="container main-hero" id="home">
         <header>
             <a href="#" class="logo">Move</a>
-            <ul>
-                <li><a href="index.html">home</a></li>
-                <li><a href="#">photos</a></li>
-                <li><a href="#">video</a></li>
-                <li><a href="#">about</a></li>
-            </ul>
+            <nav>
+                <ul>
+                    <li><a href="#home">home</a></li>
+                    <li><a href="#about">about</a></li>
+                    <li><a href="#photos">photos</a></li>
+                    <li><a href="#">video</a></li>
+                </ul>
+            </nav>
         </header>
-        <div class="contat">
-            <h2>robanzel</h2>
-            <p>
-                Princess Rapunzel, who possesses long magical hair. She is kidnapped as a child by an evil woman named Mother Gothel and kept in a tall tower, far away from the outside world. Upon reaching the age of eighteen, Rapunzel becomes curious about the outside world.  
-            </p>
-            <button>click here</button>
+
+        <div class="content">
+            <h2>Rapunzel</h2>
+            <p>Princess Rapunzel, who possesses long magical hair. She is kidnapped as a child and kept in a tall tower.</p>
+            <a href="#photos" class="btn">View Gallery</a>
         </div>
     </div>
+
+<section class="about-section" id="about">
+    <div class="about-container">
+        
+        <div class="about-content">
+            <span class="sub-title">The Legend of the Golden Hair</span>
+            <h2 class="about-title">About Rapunzel</h2>
+            <div class="divider"></div>
+            <p class="about-description">
+                Rapunzel is a spirited and determined young woman. Throughout her life, 
+                she has been locked away in a hidden tower, dreaming of the world outside.
+            </p>
+            <div class="about-tags">
+                <span class="tag"><i class="icon">✨</i> Magical Hair</span>
+                <span class="tag"><i class="icon">🎨</i> Artist</span>
+                <span class="tag"><i class="icon">🦎</i> Pascal</span>
+            </div>
+        </div>
+
+        <div class="about-visual">
+            <div class="image-glow"></div> <div class="image-frame">
+                <img src="imag/About.jpg" alt="Rapunzel Tower">
+            </div>
+        </div>
+
+    </div>
+
+</section>
+    <div class="container gallery-section" id="photos">
+        <h2 class="section-title">Magical Gallery</h2>
+        <div class="slider-wrapper">
+            <div class="slide fade"><img src="imag/photo1.jpg" alt=""></div>
+            <div class="slide fade"><img src="imag/photo3.jpg" alt=""></div>
+            <div class="slide fade"><img src="imag/photo4.jpg" alt=""></div>
+            <div class="slide fade"><img src="imag/photo5.jpg" alt=""></div>
+            <div class="slide fade"><img src="imag/photo6.jpg" alt=""></div>
+            <div class="slide fade"><img src="imag/photo7.jpg" alt=""></div>
+            <div class="slide fade"><img src="imag/photo8.jpg" alt=""></div>
+            <div class="slide fade"><img src="imag/photo9.jpg" alt=""></div>
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+    </div>
+    <section class="video-section" id="movie-clip">
+    <div class="video-container">
+        <h2 class="video-title">The Magic Begins</h2>
+        <div class="video-wrapper">
+            <iframe 
+                src="https://www.youtube.com/embed/AZrX6yp-KtE" 
+                title="TANGLED Clip - A Princess Was Born" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+        <p class="video-caption">Watch the story of how the magical golden flower changed everything.</p>
+    </div>
+
+</section>
+<button id="backToTop" title="Go to top">↑</button>
+<footer class="main-footer">
+    <div class="footer-content">
+        <div class="footer-logo">
+            <h2>Rapunzel</h2>
+            <p>Live your dreams, the world is waiting for you.</p>
+        </div>
+        
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#photos">Gallery</a></li>
+                <li><a href="#movie-clip">Video</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-social">
+            <h3>Follow the Magic</h3>
+            <div class="social-icons">
+                <a href="#">✨</a>
+                <a href="#">🎨</a>
+                <a href="#">🌸</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2024 Rapunzel's Magic. All rights reserved.</p>
+    </div>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
